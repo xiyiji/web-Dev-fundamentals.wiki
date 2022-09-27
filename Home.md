@@ -70,3 +70,58 @@ React has another special built-in object called state, which allows components 
 This function is a valid React component because it accepts a single “props” (which stands for properties) object argument with data and returns a React element. We call such components “function components” because they are literally JavaScript functions.
 
 
+## Lifecycle of components
+Each component in React has a lifecycle which you can monitor and manipulate during its three main phases.
+The three phases are: Mounting, Updating, and Unmounting.
+Mounting means putting elements into the DOM.
+React has four built-in methods that gets called, in this order, when mounting a component:
+constructor()
+getDerivedStateFromProps()
+render()
+componentDidMount()
+Updating: Updating is the stage when the state of a component is updated and the application is repainted.
+Unmounting: As the name suggests Unmounting is the final step of the component lifecycle where the component is removed from the page.
+The render() method is required and will always be called, the others are optional and will be called if you define them.
+
+## React Router
+React Router is a fully-featured client and server-side routing library for React, a JavaScript library for building user interfaces. React Router runs anywhere React runs; on the web, on the server with node.js, and on React Native.
+
+# NodeJS
+Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+
+Node. js is primarily used for non-blocking, event-driven servers, due to its single-threaded nature. It's used for traditional web sites and back-end API services, but was designed with real-time, push-based architectures in mind.
+Node.js can generate dynamic page content
+Node.js can create, open, read, write, delete, and close files on the server
+Node.js can collect form data
+Node.js can add, delete, modify data in your database
+
+## NodeJS Module
+Module in Node.js is a simple or complex functionality organized in single or multiple JavaScript files which can be reused throughout the Node.js application.
+
+Node.js Module Types
+Node.js includes three types of modules:
+### Core Modules
+
+
+Core Module | Description
+http | http module includes classes, methods and events to create Node.js http server.
+url | url module includes methods for URL resolution and parsing.
+querystring | querystring module includes methods to deal with query string.
+path | path module includes methods to deal with file paths.
+fs | fs module includes classes, methods, and events to work with file I/O.
+util | util module includes utility functions useful for programmers.
+
+### Local Modules
+### Third Party Modules
+
+
+##JWT
+JSON Web Tokens (JWT) According to [jwt.io](https://jwt.io/introduction/), JWT is an open standard claims representation format that defines a compact way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with HMAC algorithm) or a public-private key pair using RSA.
+We can use JWTs in the following cases.
+1. Authorization
+When the user logs-in to a website, the authorization server provides him with an access token that can be used to access routes, services and resources. This access token can be a JWT.
+Nowadays, JWT is widely used in single sign-on feature, as JWT is compact as compared to XML based standards such as SAML and it can be easily passed in HTML and HTTP environments.
+2. Information exchange
+JWT contains three elements — header, payload and signature/encryption data.
+
+
