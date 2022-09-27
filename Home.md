@@ -19,9 +19,25 @@ HTML DOM - standard model for HTML documents
 OOP (Object-oriented programming) is a [programming paradigm] based on the concept of "[objects] , which can contain [data] ) and [code]
  data in the form of [fields] (often known as [attributes]  or properties), and code, in the form of procedures (often known as [methods]
 
-
 A common feature of objects is that procedures (or methods) are attached to them and can access and modify the object's data fields. In this brand of OOP, there is usually a special name such as [this] or self used to refer to the current object. In OOP, computer programs are designed by making them out of objects that interact with one another.
 OOP languages are diverse, but the most popular ones are [class-based], meaning that objects are [instances]of [classes] which also determine their [types]
+
+
+# HTML
+ The HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.
+HTML basic tags
+Tag | Description
+<!DOCTYPE> | Defines the document type
+<html> | Defines an HTML document
+<head> | Contains metadata/information for the document
+<title> | Defines a title for the document
+<body> | Defines the document's body
+<h1> to <h6> | Defines HTML headings
+<p> | Defines a paragraph
+<br> | Inserts a single line break
+<hr> | Defines a thematic change in the content
+<!--...--> | Defines a comment
+
 
 # What is CSS selector ? 
 In CSS, selectors are patterns used to select the element(s) you want to style.
@@ -132,3 +148,6 @@ Redux is an add-on to React.
 It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test. On top of that, it provides a great developer experience, such as [live code editing combined with a time traveling debugger] You can use Redux together with [React](https://reactjs.org/), or with any other view library. It is tiny (2kB, including dependencies), but has a large ecosystem of addons available.
 
 Passing Data Between Adjacent Components is much easier.
+
+## OAuth 2.0
+OAuth 2.0 is the industry-standard protocol for authorization. OAuth 2.0 focuses on client developer simplicity while providing specific authorization flows for web applications, desktop applications, mobile phones, and living room devices. This specification and its extensions are being developed within the [IETF OAuth Working Group](https://www.ietf.org/mailman/listinfo/oauth).
