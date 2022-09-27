@@ -64,9 +64,9 @@ Props are used to pass data, whereas state is for managing data. Data from props
 
 React has another special built-in object called state, which allows components to create and manage their own data. So unlike props, components cannot pass data with state, but they can create and manage it internally.
 
-function Welcome(props) {
-  return <h1>Hello, {props.name}</h1>;
-}
+`function Welcome(props) {`
+  `return <h1>Hello, {props.name}</h1>;`
+`}`
 This function is a valid React component because it accepts a single “props” (which stands for properties) object argument with data and returns a React element. We call such components “function components” because they are literally JavaScript functions.
 
 
