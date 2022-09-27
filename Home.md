@@ -71,6 +71,7 @@ This function is a valid React component because it accepts a single “props”
 
 
 ## Lifecycle of components
+In applications with many components, it’s very important to free up resources taken by the components when they are destroyed.
 Each component in React has a lifecycle which you can monitor and manipulate during its three main phases.
 The three phases are: Mounting, Updating, and Unmounting.
 Mounting means putting elements into the DOM.
@@ -125,3 +126,9 @@ Nowadays, JWT is widely used in single sign-on feature, as JWT is compact as com
 JWT contains three elements — header, payload and signature/encryption data.
 
 
+## Redux
+Redux is a predictable state container for JavaScript apps.
+Redux is an add-on to React.
+It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test. On top of that, it provides a great developer experience, such as [live code editing combined with a time traveling debugger] You can use Redux together with [React](https://reactjs.org/), or with any other view library. It is tiny (2kB, including dependencies), but has a large ecosystem of addons available.
+
+Passing Data Between Adjacent Components is much easier.
