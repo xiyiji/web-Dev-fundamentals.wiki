@@ -27,17 +27,17 @@ OOP languages are diverse, but the most popular ones are [class-based], meaning 
  The HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.
  HTML (HyperText Markup Language) is the most basic building block of the Web. It defines the meaning and structure of web content
 HTML basic tags
-* 1. Tag | Description
-* 1. <!DOCTYPE> | Defines the document type
-* 1. <html> | Defines an HTML document
-* 1. <head> | Contains metadata/information for the document
-* 1. <title> | Defines a title for the document
-* 1. <body> | Defines the document's body
-* 1. <h1> to <h6> | Defines HTML headings
-* 1. <p> | Defines a paragraph
-* 1. <br> | Inserts a single line break
-* 1. <hr> | Defines a thematic change in the content
-* 1. <!--...--> | Defines a comment
+*  Tag | Description
+* <!DOCTYPE> | Defines the document type
+*  <html> | Defines an HTML document
+*  <head> | Contains metadata/information for the document
+* <title> | Defines a title for the document
+*  <body> | Defines the document's body
+*  <h1> to <h6> | Defines HTML headings
+*  <p> | Defines a paragraph
+* . <br> | Inserts a single line break
+*  <hr> | Defines a thematic change in the content
+* <!--...--> | Defines a comment
 
 
 # What is CSS selector ? 
