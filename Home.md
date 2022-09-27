@@ -63,6 +63,20 @@ Like an array, it remembers the insertion order.
 A Set is a collection of unique elements that can be of any type. Set is also an ordered collection of elements, which means that elements will be retrieved in the same order that they were inserted in.
 A Set in JavaScript behaves the same way as a mathematical set.
 
+## Asynchronous
+A call stack is a structure in JavaScript that is used to hold a list of function invocations temporarily. A global execution context is created and added at the bottom of the call stack as soon as your JavaScript application begins to execute. Because JavaScript is single-threaded, everything on this page is executed by a single thread. This execution thread starts traversing through your code one line at a time.
+
+When it comes to code that takes some time to complete (like frequently made requests to servers), running your code synchronously is not the best option because it can take some time to get your data back, and you may not want your program to wait while the request is being made; instead, you want it to keep doing other things.
+
+To achieve this, you need to use an asynchronous function to request external data and pass it a callback function as a parameter. This way, the function can start now, and then the callback function can run and finish later once the request is complete and the data is received.
+
+In contrast to synchronous programming, an operation is said to be asynchronous or non-blocking if the next task can begin its execution process without waiting for a current task to be completed. As a result of asynchronous programming, you can perform numerous requests (making API requests and receiving a response, scrolling a page, repainting and updating the location) simultaneously, thereby completing tasks in a shorter time.
+
+Callbacks are the oldest way of handling asynchronous requests in JavaScript. A callback function is passed as a parameter to another function and then executed at a later time. The function that receives the callback function as a parameter is usually handling another task (like making an API request, waiting for a timer to expire, etc.) that may take some time to complete and block the other functions from running.
+
+Unlike normal functions that return a result or value immediately, asynchronous functions that use callbacks do not return anything immediately. Using asynchronous functions allows JavaScript to continue executing other functions and “call back” the result data returned from the asynchronous function after the request is completed.
+
+
 
 # What Is React?
 React is a declarative, efficient, and flexible JavaScript library for building user interfaces. It lets you compose complex UIs from small and isolated pieces of code called “components”.
